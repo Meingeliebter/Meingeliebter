@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy [Tu Nombre]
+# 👋 ¡Hola! Soy Manuel
 
 🎓 **Estudiante de Ingeniería de Software — 6.º semestre**
 💻 Apasionado por el desarrollo de software y la creación de soluciones tecnológicas.
