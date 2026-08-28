@@ -1,112 +1,120 @@
 # 👋 ¡Hola! Soy Manuel
 
 🎓 **Estudiante de Ingeniería de Software — 6.º semestre**
-💻 Apasionado por el desarrollo de software y la creación de soluciones tecnológicas.
+💻 **Desarrollador de Software en formación**
 
-Actualmente me encuentro fortaleciendo mis conocimientos en **desarrollo web, programación y bases de datos**, mientras continúo aprendiendo nuevas tecnologías y buenas prácticas de desarrollo.
+Soy estudiante de Ingeniería de Software apasionado por el desarrollo de aplicaciones y la creación de soluciones tecnológicas. Actualmente estoy fortaleciendo mis conocimientos en **desarrollo Frontend, Backend y bases de datos**, trabajando principalmente con tecnologías del ecosistema Java y JavaScript.
 
 ---
 
 ## 🚀 Sobre mí
 
-Soy estudiante de Ingeniería de Software con interés en el desarrollo de aplicaciones y la construcción de soluciones eficientes y funcionales.
+Me interesa el desarrollo de software y aprender continuamente nuevas tecnologías y buenas prácticas.
 
-Me gusta aprender mediante la práctica, trabajar en proyectos y enfrentar nuevos retos que me permitan mejorar mis habilidades como desarrollador.
+Durante mi formación universitaria he trabajado en proyectos relacionados con **desarrollo web, programación orientada a objetos, APIs, bases de datos y desarrollo de aplicaciones**.
 
-Actualmente cuento con conocimientos en:
+Mi enfoque actual está en seguir creciendo como desarrollador **Full Stack**, fortaleciendo tanto mis conocimientos de Frontend como de Backend.
 
-* 🗄️ **Bases de datos**
-* 🌐 **HTML & CSS**
+---
+
+## 🛠️ Tecnologías
+
+### 🎨 Frontend
+
+* 🌐 **HTML5**
+* 🎨 **CSS3**
 * ⚡ **JavaScript**
-* ☕ **Java**
 * ⚛️ **React** — conocimientos básicos
-* 💻 Desarrollo y lógica de programación
 
-Mi objetivo es seguir creciendo profesionalmente y adquirir experiencia en proyectos reales, trabajando con nuevas tecnologías y metodologías de desarrollo.
-
----
-
-## 🛠️ Tecnologías y herramientas
-
-### Lenguajes
-
-`Java` `JavaScript` `HTML` `CSS`
-
-### Frameworks / Librerías
-
-`React`
-
-### Bases de datos
-
-`SQL` `Bases de datos relacionales`
-
-### Actualmente aprendiendo
-
-`React` `Desarrollo Frontend` `Buenas prácticas de desarrollo` `Arquitectura de software`
+Me interesa la creación de interfaces web funcionales, organizadas y responsivas, y actualmente continúo profundizando mis conocimientos en React y JavaScript.
 
 ---
 
-## 📚 Formación
+### ⚙️ Backend
+
+* ☕ **Java**
+* 🌱 **Spring Boot**
+* 🔌 Desarrollo de **APIs REST**
+* 🧩 Programación Orientada a Objetos
+
+Tengo conocimientos en Java y Spring Boot para el desarrollo de aplicaciones backend y APIs, y continúo fortaleciendo mis conocimientos en arquitectura y buenas prácticas de desarrollo.
+
+---
+
+### 🗄️ Bases de datos
+
+* 💾 **SQL**
+* 🗃️ **Bases de datos relacionales**
+* 🔗 Diseño y manejo de datos
+
+Cuento con conocimientos en bases de datos y SQL, incluyendo la creación, consulta y gestión de información para aplicaciones.
+
+---
+
+## 📚 Formación académica
 
 🎓 **Ingeniería de Software**
 📌 **6.º semestre**
 
-Durante mi formación académica he desarrollado proyectos relacionados con programación, bases de datos, desarrollo web y fundamentos de ingeniería de software.
+A lo largo de mi formación he adquirido conocimientos en:
+
+* Programación
+* Desarrollo web
+* Programación orientada a objetos
+* Bases de datos
+* Ingeniería de software
+* Desarrollo de aplicaciones
+* Arquitectura y diseño de software
 
 ---
 
-## 🎯 Objetivos
+## 🎯 Actualmente estoy aprendiendo
 
-* 🚀 Mejorar mis habilidades como desarrollador de software.
-* ⚛️ Profundizar mis conocimientos en React y JavaScript.
-* 🗄️ Fortalecer mis conocimientos en bases de datos.
-* 💻 Participar en proyectos reales y colaborativos.
-* 📖 Aprender nuevas tecnologías y buenas prácticas.
-* 🌎 Prepararme para iniciar mi carrera profesional en el desarrollo de software.
+* ⚛️ Profundizando en **React**
+* ⚡ Mejorando mis conocimientos de **JavaScript**
+* 🌱 Profundizando en **Spring Boot**
+* 🔌 Desarrollo de APIs REST
+* 🗄️ Diseño y optimización de bases de datos
+* 🏗️ Arquitectura y buenas prácticas de software
 
 ---
 
-## 📊 Mis conocimientos
+## 💡 Mi objetivo
+
+Mi objetivo es convertirme en un **desarrollador Full Stack**, adquirir experiencia trabajando en proyectos reales y continuar aprendiendo tecnologías que me permitan crear aplicaciones escalables, eficientes y de calidad.
+
+Estoy interesado en oportunidades donde pueda **aprender, aportar mis conocimientos y crecer profesionalmente dentro del mundo del desarrollo de software**.
+
+---
+
+## 💻 Stack
 
 ```text
-JavaScript   ███████░░░  70%
-Java         ███████░░░  70%
-HTML         ████████░░  80%
-CSS          ███████░░░  70%
-Bases de datos ███████░░░ 70%
-React        ████░░░░░░  40%
-```
+Frontend
+├── HTML5
+├── CSS3
+├── JavaScript
+└── React
 
-> Estos porcentajes representan de manera aproximada mi nivel actual y están en constante evolución a medida que sigo aprendiendo y desarrollando proyectos.
+Backend
+├── Java
+├── Spring Boot
+└── APIs REST
+
+Bases de Datos
+└── SQL
+```
 
 ---
 
-## 💡 Un poco más sobre mí
+## 📈 En constante aprendizaje
 
-```java
-public class Developer {
+> "El código no se trata solo de escribir programas, sino de aprender constantemente a resolver problemas de una mejor manera."
 
-    String carrera = "Ingeniería de Software";
-    int semestre = 6;
-
-    String[] conocimientos = {
-        "Java",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "Bases de datos",
-        "React"
-    };
-
-    String objetivo = "Seguir aprendiendo y crear soluciones de software";
-
-}
-```
+🚀 **Siempre aprendiendo, creando y mejorando.**
 
 ---
 
 ## 🤝 ¡Conectemos!
 
-Estoy abierto a oportunidades para **aprender, colaborar y participar en proyectos de desarrollo de software**.
-
-⭐ Si alguno de mis proyectos te parece interesante, ¡no dudes en explorarlo!
+Si estás interesado en colaborar en proyectos, compartir conocimientos o simplemente hablar sobre desarrollo de software, ¡no dudes en contactarme!
