@@ -1,120 +1,162 @@
-# 👋 ¡Hola! Soy Manuel
+# 👋 Hi, I'm Manuel
 
-🎓 **Estudiante de Ingeniería de Software — 6.º semestre**
-💻 **Desarrollador de Software en formación**
+### 🎓 Software Engineering Student · 6th Semester
 
-Soy estudiante de Ingeniería de Software apasionado por el desarrollo de aplicaciones y la creación de soluciones tecnológicas. Actualmente estoy fortaleciendo mis conocimientos en **desarrollo Frontend, Backend y bases de datos**, trabajando principalmente con tecnologías del ecosistema Java y JavaScript.
+### 💻 Software Developer in Training · Full Stack Enthusiast
 
----
+I'm a **Software Engineering student** passionate about software development and building technology-driven solutions. I'm currently strengthening my skills across **Frontend, Backend, and Databases**, mainly working with technologies from the **Java and JavaScript ecosystems**.
 
-## 🚀 Sobre mí
-
-Me interesa el desarrollo de software y aprender continuamente nuevas tecnologías y buenas prácticas.
-
-Durante mi formación universitaria he trabajado en proyectos relacionados con **desarrollo web, programación orientada a objetos, APIs, bases de datos y desarrollo de aplicaciones**.
-
-Mi enfoque actual está en seguir creciendo como desarrollador **Full Stack**, fortaleciendo tanto mis conocimientos de Frontend como de Backend.
+I'm focused on becoming a **Full Stack Developer**, continuously learning modern technologies, software architecture, and development best practices.
 
 ---
 
-## 🛠️ Tecnologías
+## 🚀 About Me
+
+* 🎓 Currently studying **Software Engineering — 6th semester**
+* 💻 Passionate about **Web & Software Development**
+* 🌱 Currently improving my **JavaScript, React & Spring Boot** skills
+* 🔌 Interested in building **REST APIs and backend applications**
+* 🗄️ Learning more about **database design and optimization**
+* 🏗️ Interested in **Software Architecture & Clean Code**
+* 🎯 Goal: Become a professional **Full Stack Developer**
+
+During my university journey, I've worked on projects involving:
+
+`Web Development` · `Object-Oriented Programming` · `REST APIs` · `Databases` · `Software Engineering` · `Application Development`
+
+---
+
+# 🛠️ Tech Stack
 
 ### 🎨 Frontend
 
-* 🌐 **HTML5**
-* 🎨 **CSS3**
-* ⚡ **JavaScript**
-* ⚛️ **React** — conocimientos básicos
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
 
-Me interesa la creación de interfaces web funcionales, organizadas y responsivas, y actualmente continúo profundizando mis conocimientos en React y JavaScript.
+**HTML5** · **CSS3** · **JavaScript** · **React**
+
+I'm interested in creating **clean, functional, responsive, and user-friendly interfaces**, while continuing to deepen my knowledge of React and modern JavaScript.
 
 ---
 
 ### ⚙️ Backend
 
-* ☕ **Java**
-* 🌱 **Spring Boot**
-* 🔌 Desarrollo de **APIs REST**
-* 🧩 Programación Orientada a Objetos
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring" />
+</p>
 
-Tengo conocimientos en Java y Spring Boot para el desarrollo de aplicaciones backend y APIs, y continúo fortaleciendo mis conocimientos en arquitectura y buenas prácticas de desarrollo.
+**Java** · **Spring Boot** · **REST APIs** · **Object-Oriented Programming**
 
----
-
-### 🗄️ Bases de datos
-
-* 💾 **SQL**
-* 🗃️ **Bases de datos relacionales**
-* 🔗 Diseño y manejo de datos
-
-Cuento con conocimientos en bases de datos y SQL, incluyendo la creación, consulta y gestión de información para aplicaciones.
+I have experience developing backend applications and REST APIs with Java and Spring Boot, while continuing to improve my understanding of **architecture, scalability, and best practices**.
 
 ---
 
-## 📚 Formación académica
+### 🗄️ Databases
 
-🎓 **Ingeniería de Software**
-📌 **6.º semestre**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
+</p>
 
-A lo largo de mi formación he adquirido conocimientos en:
+**SQL** · **Relational Databases** · **Data Modeling**
 
-* Programación
-* Desarrollo web
-* Programación orientada a objetos
-* Bases de datos
-* Ingeniería de software
-* Desarrollo de aplicaciones
-* Arquitectura y diseño de software
+I have knowledge of creating, querying, and managing relational databases, with a current focus on improving **database design, performance, and data organization**.
 
 ---
 
-## 🎯 Actualmente estoy aprendiendo
+# 📚 Academic Background
 
-* ⚛️ Profundizando en **React**
-* ⚡ Mejorando mis conocimientos de **JavaScript**
-* 🌱 Profundizando en **Spring Boot**
-* 🔌 Desarrollo de APIs REST
-* 🗄️ Diseño y optimización de bases de datos
-* 🏗️ Arquitectura y buenas prácticas de software
+### 🎓 Software Engineering
+
+**6th Semester**
+
+Throughout my academic journey, I've developed knowledge in:
+
+* 💻 Programming
+* 🌐 Web Development
+* 🧩 Object-Oriented Programming
+* 🗄️ Databases
+* 🏗️ Software Engineering
+* 🔌 API Development
+* 🏛️ Software Architecture & Design
 
 ---
 
-## 💡 Mi objetivo
-
-Mi objetivo es convertirme en un **desarrollador Full Stack**, adquirir experiencia trabajando en proyectos reales y continuar aprendiendo tecnologías que me permitan crear aplicaciones escalables, eficientes y de calidad.
-
-Estoy interesado en oportunidades donde pueda **aprender, aportar mis conocimientos y crecer profesionalmente dentro del mundo del desarrollo de software**.
-
----
-
-## 💻 Stack
+# 🌱 Currently Learning
 
 ```text
-Frontend
-├── HTML5
-├── CSS3
-├── JavaScript
-└── React
-
-Backend
-├── Java
-├── Spring Boot
-└── APIs REST
-
-Bases de Datos
-└── SQL
+┌─────────────────────────────────────────────┐
+│              CURRENTLY LEARNING             │
+├─────────────────────────────────────────────┤
+│                                             │
+│  ⚛️  React & Modern JavaScript              │
+│  🌱  Spring Boot                            │
+│  🔌  REST API Development                   │
+│  🗄️  Database Design & Optimization         │
+│  🏗️  Software Architecture                 │
+│  ✨  Clean Code & Best Practices             │
+│                                             │
+└─────────────────────────────────────────────┘
 ```
 
 ---
 
-## 📈 En constante aprendizaje
+# 💻 My Stack
 
-> "El código no se trata solo de escribir programas, sino de aprender constantemente a resolver problemas de una mejor manera."
+```text
+                    FULL STACK
+                        │
+          ┌─────────────┴─────────────┐
+          │                           │
+      🎨 FRONTEND                 ⚙️ BACKEND
+          │                           │
+     HTML5 · CSS3               ☕ Java
+     JavaScript                 🌱 Spring Boot
+     ⚛️ React                   🔌 REST APIs
+          │                           │
+          └─────────────┬─────────────┘
+                        │
+                  🗄️ DATABASE
+                        │
+                  SQL · Relational DB
+```
 
-🚀 **Siempre aprendiendo, creando y mejorando.**
+### ⚡ Stack Overview
+
+| Area             | Technologies                             |
+| ---------------- | ---------------------------------------- |
+| 🎨 **Frontend**  | HTML5 · CSS3 · JavaScript · React        |
+| ⚙️ **Backend**   | Java · Spring Boot · REST APIs           |
+| 🗄️ **Database** | SQL · Relational Databases               |
+| 🧩 **Concepts**  | OOP · Software Architecture · Clean Code |
+| 🎯 **Focus**     | Full Stack Development                   |
 
 ---
 
-## 🤝 ¡Conectemos!
+# 🎯 My Goal
 
-Si estás interesado en colaborar en proyectos, compartir conocimientos o simplemente hablar sobre desarrollo de software, ¡no dudes en contactarme!
+My goal is to become a **Full Stack Developer**, gain professional experience working on real-world projects, and continue learning technologies that allow me to build **scalable, efficient, maintainable, and high-quality applications**.
+
+I'm looking for opportunities where I can:
+
+> 🚀 **Learn · Contribute · Build · Improve · Grow**
+
+I'm especially interested in environments where I can collaborate with other developers, solve real-world problems, and continue growing as a software engineer.
+
+---
+
+# 📈 Always Learning
+
+> *"Code is not just about writing programs; it's about constantly learning how to solve problems better."*
+
+🚀 **Always learning. Always building. Always improving.**
+
+---
+
+# 🤝 Let's Connect!
+
+I'm always open to **collaborating on projects, sharing knowledge, learning from others, and discussing software development**.
+
+If you're interested in technology, software engineering, or building something together, feel free to reach out!
+
+### 💻 Let's build something great together. 🚀
