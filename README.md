@@ -26,6 +26,41 @@ During my university journey, I've worked on projects involving:
 
 ---
 
+# 📌 Featured Projects
+
+### 🐟 [SIGEPES — Sustainable Fishing Management System](https://github.com/Meingeliebter/sigepes)
+
+Full-stack web application that digitizes Colombia's artisanal fishing regulation: fishing trip logbooks, permits, species and minimum sizes, closed seasons, quotas, traceability, complaints, reports and an audit trail.
+
+* ⚙️ REST API with **Spring Boot 4 + Java 21 + PostgreSQL**, Flyway migrations and Swagger docs
+* 🔐 Role-based security (Fisher · Inspector · Admin) with **Spring Security + JWT**
+* 🚀 **CI/CD with GitHub Actions**: tests on every PR, Docker images on GHCR, API on **Railway**, frontend on **Vercel**
+* 🗺️ Frontend in **React 19 + TypeScript + Material UI** with Leaflet maps
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,react,ts,docker,githubactions" />
+</p>
+
+### 🛍️ E-commerce Platform — Beauty Store
+
+Full-stack online store with product catalog, shopping cart, checkout and orders.
+
+* ⚙️ Layered REST API (controller · service · repository) with **Spring Boot + Java 17**, DTO validation and dynamic filtering with JPA Specifications
+* 🔐 Authentication with **Spring Security + JWT**, API documented with OpenAPI / Swagger
+* 🐳 Backend and **PostgreSQL** containerized with **Docker Compose**
+* 🎨 Storefront built with **React + Vite + Tailwind CSS**
+
+| Repository | Description |
+| ---------- | ----------- |
+| [ecommerce-backend](https://github.com/Meingeliebter/ecommerce-backend) | Spring Boot REST API |
+| [ecommerce-frontend](https://github.com/Meingeliebter/ecommerce-frontend) | React storefront |
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,react,vite,tailwind" />
+</p>
+
+---
+
 # 🛠️ Tech Stack
 
 ### 🎨 Frontend
@@ -61,6 +96,18 @@ I have experience developing backend applications and REST APIs with Java and Sp
 **SQL** · **Relational Databases** · **Data Modeling**
 
 I have knowledge of creating, querying, and managing relational databases, with a current focus on improving **database design, performance, and data organization**.
+
+---
+
+### ☁️ DevOps & Cloud
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel" />
+</p>
+
+**Docker** · **Docker Compose** · **GitHub Actions (CI/CD)** · **Railway** · **Vercel** · **Git**
+
+I deploy my projects with containers and automated pipelines that build, test and publish every change.
 
 ---
 
@@ -127,7 +174,8 @@ Throughout my academic journey, I've developed knowledge in:
 | ---------------- | ---------------------------------------- |
 | 🎨 **Frontend**  | HTML5 · CSS3 · JavaScript · React        |
 | ⚙️ **Backend**   | Java · Spring Boot · REST APIs           |
-| 🗄️ **Database** | SQL · Relational Databases               |
+| 🗄️ **Database** | SQL · PostgreSQL · Relational Databases  |
+| ☁️ **DevOps**    | Docker · GitHub Actions · Railway · Vercel |
 | 🧩 **Concepts**  | OOP · Software Architecture · Clean Code |
 | 🎯 **Focus**     | Full Stack Development                   |
 
