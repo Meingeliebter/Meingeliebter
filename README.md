@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Manuel
 
-### 🎓 Software Engineering Student · 6th Semester
+### 🎓 Software Engineering Student · 7th Semester
 
 ### 💻 Software Developer in Training · Full Stack Enthusiast
 
@@ -12,7 +12,7 @@ I'm focused on becoming a **Full Stack Developer**, continuously learning modern
 
 ## 🚀 About Me
 
-* 🎓 Currently studying **Software Engineering — 6th semester**
+* 🎓 Currently studying **Software Engineering — 7th semester**
 * 💻 Passionate about **Web & Software Development**
 * 🌱 Currently improving my **JavaScript, React & Spring Boot** skills
 * 🔌 Interested in building **REST APIs and backend applications**
@@ -115,7 +115,7 @@ I deploy my projects with containers and automated pipelines that build, test an
 
 ### 🎓 Software Engineering
 
-**6th Semester**
+**7th Semester**
 
 Throughout my academic journey, I've developed knowledge in:
 
